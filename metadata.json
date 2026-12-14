@@ -1,0 +1,6 @@
+{
+  "name": "Exam Countdown",
+  "description": "Pure AMOLED black offline live wallpaper counting down net study time to Class X revisionary exams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
